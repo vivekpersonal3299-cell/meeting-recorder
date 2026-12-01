@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>in.appitup.meetingrecorder</string>
+<key>CFBundleName</key><string>Meeting Recorder</string>
+<key>CFBundleExecutable</key><string>MeetingRecorder</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>CFBundleShortVersionString</key><string>2.0</string>
+<key>LSMinimumSystemVersion</key><string>15.0</string>
+<key>NSMicrophoneUsageDescription</key><string>Records your side of meetings.</string>
+<key>NSCalendarsFullAccessUsageDescription</key><string>Finds meetings with Google Meet links to join.</string>
+<key>NSDocumentsFolderUsageDescription</key><string>Saves recordings in Documents/Appitup/Meetings.</string>
+</dict></plist>

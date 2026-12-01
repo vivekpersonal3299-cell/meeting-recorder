@@ -1,0 +1,12 @@
+# Speech model (465 MB): download it, see README
+models/
+# Old version, kept locally
+backup-v1/
+# Recordings never belong here
+*.mov
+*.mp4
+*.m4a
+*.wav
+.DS_Store
+__pycache__/
+*.app/
