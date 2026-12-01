@@ -49,3 +49,6 @@ Tools: `list_projects`, `list_meetings`, `get_meeting`, `get_transcript`, `searc
 - `src/App.swift`: SwiftUI interface.
 - `transcribe.py`: mixes tracks and transcribes with whisper.cpp.
 - `mcp/server.py`: MCP server, Python standard library only.
+
+## License
+Code: MIT, see `LICENSE`. The appitup logo (`res/icon.png`, `res/AppIcon.icns`) is not covered: all rights reserved. The Bricolage Grotesque font is under the SIL Open Font License (`res/Bricolage-OFL.txt`).
